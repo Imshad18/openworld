@@ -1,5 +1,7 @@
 # OPENWORLD
 
+by Shadab
+
 An open-world crime adventure that runs in a browser tab. One HTML file, no downloads, nothing loaded from a server. Every texture, model, sound and radio station is made in code.
 
 You are Teo Brack, back in Port Callory after six years on the boats. Your sister's garage is about to be taken by the man who owns the harbour. How you deal with that is the story. What you do the rest of the time is up to you.
