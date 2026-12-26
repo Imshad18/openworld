@@ -1,0 +1,15 @@
+{
+  "name": "openworld",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "6.0.0",
+    "esbuild": "0.28.2",
+    "three": "0.188.0",
+    "playwright-core": "1.66.1"
+  }
+}
